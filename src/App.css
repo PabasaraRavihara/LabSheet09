@@ -1,0 +1,48 @@
+/* App.css */
+:root {
+  --primary-green: #198754;
+  --light-bg: #f8f9fa;
+}
+
+body {
+  background-color: #ffffff;
+  min-height: 100vh;
+  padding-bottom: 60px; /* Space for footer */
+}
+
+/* Header Styling */
+.header-logo {
+  color: var(--primary-green);
+  font-weight: 700;
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+/* Custom Active State for Plant List (Dark Green) */
+.list-group-item.active {
+  background-color: var(--primary-green) !important;
+  border-color: var(--primary-green) !important;
+}
+
+/* User Details Box */
+.user-details-box {
+  background-color: #f8f9fa;
+  border: 1px solid #dee2e6;
+  padding: 1rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  margin-top: 10px;
+}
+
+/* Plant Card Horizontal Layout */
+.plant-detail-card {
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  padding: 1.5rem;
+  background: white;
+}
+
+.badge-yellow {
+  background-color: #ffc107;
+  color: #000;
+}

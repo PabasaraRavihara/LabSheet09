@@ -1,0 +1,37 @@
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+body {
+  margin: 0;
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+/* Custom active state for list items */
+.list-group-item.active {
+  background-color: #5de9e6;
+  border-color: #21a8da;
+  color: white;
+}
+
+.list-group-item.active .text-muted {
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+/* Smaller font size for small elements in card titles */
+.card-title small {
+  font-size: 0.875em;
+}
+
+/* Custom cursor for clickable items */
+.list-group-item-action {
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.list-group-item-action:hover {
+  background-color: #e9ecef;
+}
